@@ -1,0 +1,43 @@
+{
+  "name": "sapphire-theme",
+  "displayName": "Sapphire",
+  "description": "A muted, dark-navy take on Atom One Dark for VS Code",
+  "version": "1.0.0",
+  "publisher": "kejvan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kejvan/sapphire.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kejvan/sapphire/issues"
+  },
+  "homepage": "https://github.com/kejvan/sapphire#readme",
+  "engines": {
+    "vscode": "^1.48.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "blue",
+    "navy",
+    "one dark",
+    "atom"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Sapphire",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Sapphire-color-theme.json"
+      }
+    ]
+  },
+  "galleryBanner": {
+    "color": "#1B2333",
+    "theme": "dark"
+  }
+}
